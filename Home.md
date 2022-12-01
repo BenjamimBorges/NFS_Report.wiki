@@ -107,4 +107,8 @@ O teste de NFS foi feito usando um cabo cat5e, foram transferidos arquivos de ap
 
 ![teste_10GB](https://user-images.githubusercontent.com/61894277/204959474-3734b1ca-8bb0-4cfd-8c60-6fe59b9ec5a2.png)
 
+
+ao utiliar o comando `iptraf` é possivel ver o trafego do arquivo.
+
+![Captura de tela de 2022-11-30 21-07-24](https://user-images.githubusercontent.com/61894277/204960270-197a530b-6ede-451b-a8f3-a8d7690a0a96.png)
 _______________________________________________________________________________________________________________________________________
