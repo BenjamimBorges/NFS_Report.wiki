@@ -48,13 +48,63 @@ ________________________________________________________________________________
 ![config_dispositivo](https://user-images.githubusercontent.com/61894277/204953851-8c6fe9d0-a6f8-4cee-a8c7-e6a99dac55c4.png)
 
 
-Repare que após o caminho da pasta que criei para ser montada há **nfs rw 0 0**. **nfs** - _Network System File_, **rw** - _sistema de arquivos para leitura e escrita_ , o primeiro 0- Este campo define se o dump do utilitário de backup fará backup do sistema de arquivos. Se definido como o sistema de arquivos "0" ignorado, o sistema de arquivos "1" será copiado e o segundo 0 - o Fsck order informa ao fsck qual ordem verificar os sistemas de arquivos, se definido como "0" o sistema de arquivos será ignorado. Para saber mais veja [aqui](https://help.ubuntu.com/community/Fstab).
+Repare que após o caminho da pasta que criei para ser montada há **nfs rw 0 0**. **nfs** - _Network File System_, **rw** - _read write, sistema de arquivos para leitura e escrita_ , o  primeiro "0" define se o dump do usuario de backup fará backup do sistema de arquivos. Se for definido como sistema de arquivos "0" deve ser ignorado, o sistema de arquivos "1" será copiado, já o segundo "0" - o Fsck order diz ao fsck em qual ordem verificar os sistemas de arquivos, se for definido como "0" o sistema de arquivos será ignorado. 
+> para mais informações [aqui](https://help.ubuntu.com/community/Fstab).
 
-Antes de montar definitivamente o diretório /fast, configurei o IP da minha placa como 192.168.0.2 para ser da mesma classe de IP do servidor como mostra a imagem abaixo utilizando do comando ifconfig:
+
+4º `AVISO` antes de montar definitivamente o diretório, configure o IP da sua placa com IP na classe do server, eu demonstro aqui com o comando `ifconfig`:
+
+![ifconfig](https://user-images.githubusercontent.com/61894277/204956775-9e74f120-2296-4d06-b5b2-321f6505155c.png)
 
 
-_______________________________________________________________________________________________________________________________________
+logo apos chequei minha conexão com o server através do comando `ping`
+
+![ping_server](https://user-images.githubusercontent.com/61894277/204956868-56cc4596-55bc-4c2b-8e9e-05d4f25aa1d8.png)
+
+5º Feito as configurações e a checagem de conexão com o servidor, o proximo passo é a montagem com o seguinte comando:
+> `mount 192.168.0.1:/fast /media/fast`
+
+![montagem](https://user-images.githubusercontent.com/61894277/204957746-a8063802-cb07-4a8c-bfd8-7b077fd59f0a.png)
+
+______________________________________________________________________________________________________________________________________
 
 ## TESTES
 ### Como foi testado?
+
+O teste de NFS foi feito usando um cabo cat5e, foram transferidos arquivos de aproximadamente 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB. Será medido o tempo decorrido com o comando `time rsync -avh --info=progress2 --stats pastaorigem pastadestino`
+
+`1MB`
+
+![teste_1mb](https://user-images.githubusercontent.com/61894277/204959314-ef7eab25-1d76-45bc-8528-19b2474cc823.png)
+
+
+`10MB`
+
+![teste_10mb](https://user-images.githubusercontent.com/61894277/204959349-fb47a71f-ea20-49c9-b9d3-15eeb8688587.png)
+
+
+`50MB`
+
+![teste_50mb](https://user-images.githubusercontent.com/61894277/204959362-c7267064-7f5f-402b-9400-0d2aa10c2e6c.png)
+
+
+`100MB`
+
+![teste_100mb](https://user-images.githubusercontent.com/61894277/204959377-b8a47649-8f7d-4e84-9ec0-eb0814bc2fa8.png)
+
+
+`1GB`
+
+![teste_1GB](https://user-images.githubusercontent.com/61894277/204959394-7a81f3af-2c6d-472d-9ccc-db1ae64cb033.png)
+
+
+`5GB`
+
+![teste_5gb](https://user-images.githubusercontent.com/61894277/204959451-26b43c02-6200-4ba1-b6e8-77040d8c6876.png)
+
+
+`10GB`
+
+![teste_10GB](https://user-images.githubusercontent.com/61894277/204959474-3734b1ca-8bb0-4cfd-8c60-6fe59b9ec5a2.png)
+
 _______________________________________________________________________________________________________________________________________
