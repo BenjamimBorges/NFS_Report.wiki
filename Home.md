@@ -114,7 +114,7 @@ ao utiliar o comando `iptraf` é possivel ver o trafego do arquivo.
 ___________________________________________________________________________________________________________________________________________
 ## CONCLUSÃO
 
-| ARQUIVO | TEMPO DE TRANSFERENCIA/s | TAXA DE RECEBIMENTO (MB/S) |
+| ARQUIVO | TEMPO DE TRANSFERENCIA/s | TAXA DE TRANSFERENCIA (MB/S) |
 |--- |--- |--- |
 | 1MB| 15,54| 0,07380 |
 | 10MB | 10,2 | 6,13 |
@@ -123,4 +123,7 @@ ________________________________________________________________________________
 | 1GB| 480| 2,24|
 | 5GB | 484 | 11,37 |
 | 10GB| 1046| 10,56|
-| 
+
+
+Concluo que todo o sistema NFS obteve uma ótima performance, mesmo com periféricos inferiores(placa megabit) porém o cabo cat5e compensou essa descrepância.
+
