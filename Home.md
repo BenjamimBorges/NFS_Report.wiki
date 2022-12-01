@@ -100,7 +100,7 @@ O teste de NFS foi feito usando um cabo cat5e, foram transferidos arquivos de ap
 
 `5GB`
 
-![teste_5gb](https://user-images.githubusercontent.com/61894277/204959451-26b43c02-6200-4ba1-b6e8-77040d8c6876.png)
+![teste_5gb2](https://user-images.githubusercontent.com/61894277/204965490-1c0cbf3c-721c-4c2d-97bd-c20f920b2cbd.png)
 
 
 `10GB`
@@ -114,7 +114,13 @@ ao utiliar o comando `iptraf` é possivel ver o trafego do arquivo.
 ___________________________________________________________________________________________________________________________________________
 ## CONCLUSÃO
 
-| Header | Another header | Yet another header |
+| ARQUIVO | TEMPO DE TRANSFERENCIA/s | TAXA DE RECEBIMENTO (MB/S) |
 |--- |--- |--- |
-| row 1 | column 2 | column 3 |
-| row 2 | row 2 column 2 | row 2 column 3 |
+| 1MB| 15,54| 0,07380 |
+| 10MB | 10,2 | 6,13 |
+| 50MB| 8,58| 8,34|
+| 100MB | 21,02 | 4,98 |
+| 1GB| 480| 2,24|
+| 5GB | 484 | 11,37 |
+| 10GB| 1046| 10,56|
+| 
