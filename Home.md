@@ -80,7 +80,7 @@ O teste de NFS foi feito usando um cabo cat5e, foram transferidos arquivos de ap
 
 `10MB`
 
-![teste_10mb](https://user-images.githubusercontent.com/61894277/204959349-fb47a71f-ea20-49c9-b9d3-15eeb8688587.png)
+![TESTE_10MB](https://user-images.githubusercontent.com/61894277/204961230-05d6d755-7518-4980-a6b2-78538a2a4a8a.png)
 
 
 `50MB`
@@ -111,4 +111,10 @@ O teste de NFS foi feito usando um cabo cat5e, foram transferidos arquivos de ap
 ao utiliar o comando `iptraf` é possivel ver o trafego do arquivo.
 
 ![Captura de tela de 2022-11-30 21-07-24](https://user-images.githubusercontent.com/61894277/204960270-197a530b-6ede-451b-a8f3-a8d7690a0a96.png)
-_______________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________
+## CONCLUSÃO
+
+| Header | Another header | Yet another header |
+|--- |--- |--- |
+| row 1 | column 2 | column 3 |
+| row 2 | row 2 column 2 | row 2 column 3 |
